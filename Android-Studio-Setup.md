@@ -11,4 +11,4 @@ After downloading and installing Android Studio. Follow the below steps to insta
           * **Google Repository** 
           * **Google Play Services** <br/> and Install them
 
-Note:As per the latest android-studio-bundle-xxx along with the above mentioned installations( i.e Google play services and Google repository), Install all the other mandatory packages shown in SDK manager.
+Note:As per the latest android-studio-bundle-{latest} along with the above mentioned installations( i.e Google play services and Google repository), Install all the other mandatory packages shown in SDK manager.
