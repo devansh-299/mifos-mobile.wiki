@@ -34,8 +34,6 @@ By using
 
 **10. Wait for a few seconds and app should start on your device**
 
-Once this is done you can compile and run the code on your emulator or device.
-
 I prefer [Genymotion](http://www.genymotion.com/) - Android Emulator it is faster than the emulator Shipped with ADT Bundle.
 
 # Common Errors and their Fixes
