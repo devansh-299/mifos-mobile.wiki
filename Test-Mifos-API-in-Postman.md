@@ -14,7 +14,7 @@ The assumption here is that you have Postman installed. Other such REST clients 
 **3. Select Basic Authentication**
 :You should now see input fields for username and password
 
-**4. Enter the username and password**
+**4. Enter the username and password (Look SideBar for Latest Demo Credentials)**
 
 [[images/basic.png]]
 
