@@ -1,3 +1,1 @@
-#Demo Credentials
-Username: selfservice
-Password: Password@123
+#Add Footer
