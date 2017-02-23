@@ -1,3 +1,3 @@
 #Demo Credentials
-Username: selfservice
-Password: Password@123
+1. Username: selfservice
+2. Password: Password@123
