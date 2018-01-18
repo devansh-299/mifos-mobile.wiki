@@ -7,9 +7,9 @@ Follow the steps below to get project up and running on the emulator or device.
 
 **1. Clone the Repository**
 By using 
-* Using HTTP : **git clone https://github.com/openMF/self-service-app.git**.
+* Using HTTP : **git clone https://github.com/openMF/mifos-mobile.git**.
 
-* Using SSH : **git clone git@github.com:openMF/self-service-app.git**. 
+* Using SSH : **git clone git@github.com:openMF/mifos-mobile.git**. 
 
 **2. Open in Android Studio**
 
