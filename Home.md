@@ -1,6 +1,6 @@
 Welcome to the self-service-app wiki!
 
-This page have everything to help you get started with mifos self-service-app development.
+This page have everything to help you get started with mifos-mobile app development.
 
 ## Contribution Guidelines
 
