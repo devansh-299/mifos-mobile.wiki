@@ -1,4 +1,4 @@
-# Update Package Name to Release on Playstore
+# Update Package Name to Release on Playstore [WIP]
 
 This is a step by step guide for those who are willing to rename package so as to release the app on the Playstore. 
 
