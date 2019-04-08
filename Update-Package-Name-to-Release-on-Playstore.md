@@ -23,5 +23,3 @@ This is a step by step guide for those who are willing to rename package so as t
 Screenshots were borrowed from [this StackOverflow Answer](https://stackoverflow.com/a/29092698/9891823).
 
 Tried and tested on Android Studio v3.3.2.
-
-
