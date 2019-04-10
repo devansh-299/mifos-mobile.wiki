@@ -14,11 +14,15 @@ This is a step by step guide for those who are willing to rename package so as t
 
 3. It will again ask for the confirmation after checking the usages, just click on `Do Refactor`. Now, wait for sometime as it renames the package.
 
-4. Now, go to `res -> layout -> fragment_client_accounts.xml` and at the end of the file there is a declaration of Floating Action Button, in that there is a property named ` app:layout_behavior`, there you have to change the package name accordingly which will ensure that the app works without any crashes.
+4. Go to `res -> layout -> fragment_client_accounts.xml` and at the end of the file there is a declaration of Floating Action Button, in that there is a property named ` app:layout_behavior` (Line 34), there you have to change the package name accordingly which will ensure that the app works without any crashes.
 
 ![](https://i.ibb.co/LhyHGS4/fab.png)
 
-**Note:** Package name in screenshot is renamed already.
+Go to `res -> xml -> settings_preference.xml`. Change the package name on Line 27 to avoid crashes.
+
+![](https://i.ibb.co/cbHV4h4/settings.png)
+
+**Note:** Package name in the screenshots is renamed already (in Step 4).
 
 Screenshots were borrowed from [this StackOverflow Answer](https://stackoverflow.com/a/29092698/9891823).
 
