@@ -19,6 +19,7 @@
 - Integration and Unit test for each added feature.
 #### 8. UI Improvements in Repayment Schedule Table View
 - Changing the Repayment Schedule table view with [TableView](https://github.com/evrencoskun/TableView).
+#### 9. Support for Reviewing Loan Application
 
 ### Timeline
 - Week 1 and Week 2 [27th May to 9th Jun] - First feature
