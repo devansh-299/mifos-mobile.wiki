@@ -2,7 +2,7 @@
 
 ### New features to be added for 2019:  
 #### 1. Support for customer support/chat via RocketChat 
-- This feature aims at improving the customer reach to the support via providing a team communication platform (Rocket.Chat), inbuilt to the application.
+- Improving the customer reach to the support via providing a team communication platform (Rocket.Chat), inbuilt to the application.
 #### 2. Integration with an external payment system (Mojaloop, mPesa) via our payment hub. 
 - Focusing on enabling users to ​add funds to the mifos account using an external payment system ​(Mojaloop in this case) in this project. A new section in the app will be created for this purpose. 
 #### 3. Support for TOTPs with Google Authenticator ([PR 1166](https://github.com/openMF/mifos-mobile/pull/1166)) 
@@ -11,12 +11,14 @@
 #### 4. Improve outbound notification generation 
 - Migration from GCM to FCM ([PR 866](https://github.com/openMF/mifos-mobile/pull/866))
 #### 5. Better support for skinning/theming/white-labeling of the app
-- Create one another product flavor targeting some features with dynamic re-skinning.
+- Creating another product flavor targeting some features with dynamic re-skinning.
 - Documentation for achieving the same.
 #### 6. Finalize Support for viewing reports 
 - [PR 855](https://github.com/openMF/mifos-mobile/pull/855) has an initial implementation of this feature.
 #### 7. Implementation of Unit and Integration 
 - Integration and Unit test for each added feature.
+#### 8. UI Improvements in Repayment Schedule Table View
+- Changing the Repayment Schedule table view with [TableView](https://github.com/evrencoskun/TableView).
 
 ### Timeline
 - Week 1 and Week 2 [27th May to 9th Jun] - First feature
