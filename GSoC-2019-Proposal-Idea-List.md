@@ -20,6 +20,7 @@
 #### 8. UI Improvements in Repayment Schedule Table View
 - Changing the Repayment Schedule table view with [TableView](https://github.com/evrencoskun/TableView).
 #### 9. Support for Reviewing Loan Application
+#### 10. Update Filter in Saving Account Transaction Fragment ([PR 1162](https://github.com/openMF/mifos-mobile/pull/1162) and [PR 780](https://github.com/openMF/mifos-mobile/pull/780))
 
 ### Timeline
 - Week 1 and Week 2 [27th May to 9th Jun] - First feature
