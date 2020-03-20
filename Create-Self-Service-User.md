@@ -11,7 +11,7 @@ Creating a self-service user requires the following steps:
    * https://demo.mifos.io/
 2. Select clients tab on the top, click on create a new client and fill the required details
 
-## Create a self-service user 
+## Creating a Self-Service User 
 ### Creating a Self-Service User from MifosX Platform
 1. Go to the created client details
 2. Go to General tab
