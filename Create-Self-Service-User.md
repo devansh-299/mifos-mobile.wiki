@@ -8,7 +8,6 @@ Creating a self-service user requires the following steps:
 1. Go to any of the active instances of MifosX.
    * https://staging.mifos.io/
    * https://mobile.mifos.io/
-   * https://demo.mifos.io/
 2. Select clients tab on the top, click on create a new client and fill the required details
 
 ## Creating a Self-Service User 
